@@ -1,0 +1,83 @@
+.caja {
+    background-color: darkcyan;
+    width: 200px;
+    height: 200px;
+}
+.caja2 {
+    background-color: darkgoldenrod;
+    width: 100%;
+    height: 50%;
+}
+/* Se puede definir tamaño mínimo o máximo 
+con min-width o max-width o height */
+ol, ul {
+    list-style: circle;
+}
+/* Puede ser lista con imagen, 
+o posicionar los puntos inside or outside con list-style-position */
+.Opacidad {
+    opacity: 0.5;
+    text-align: center;
+    border-style:groove ; border-color: rgb(234, 189, 208);
+    border-width: 15px; 
+    border-radius: 50px;
+}
+/* Selectores */
+h1 {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    color: darkolivegreen;
+    text-decoration:underline dotted lightcoral;
+}
+h3, p {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    text-align: center;
+    color: lightcoral;
+    text-decoration: underline dotted greenyellow; 
+}
+.contenedor-pseudoclases { 
+    font-size: large;
+}
+a:link {
+    color: blue;
+}
+a:visited {
+    color: blueviolet;
+}
+a:hover {
+    color: aqua;
+}
+.estructural {
+    color: palevioletred;
+}
+.estructural li:first-child {
+    color: lightslategray;
+}
+.pseudo-elemento::first-letter {
+    text-shadow: 50px;
+    color: blueviolet;
+}
+.unidades {
+    font-size: 20px; width: 500px; background-color: rgb(234, 214, 189);
+}
+
+.unidad-pixel {
+    background-color: brown;
+    width: 75%; 
+}
+.unidad-em {
+  background-color: lightskyblue;
+  width: 25em;
+}
+.unidad-rem {
+    background-color: peru;
+    width: 8rem
+}
+.unidad-vw {
+    background-color: rgb(240, 240, 240);
+    width: 50vw;
+}
+.unidad-vh {
+    background-color: pink;
+    width: 50vh;
+}
